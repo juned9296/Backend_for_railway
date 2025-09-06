@@ -23,7 +23,7 @@ mongoose.connect(MONGO_URI, {
 
 // -------------------- ROUTES -------------------- //
 app.get('/', (req, res) => {
-  res.send('Backend is running on Railway!');
+  res.send('Backend is running on Railway Smoothly!');
 });
 
 // Example API route
