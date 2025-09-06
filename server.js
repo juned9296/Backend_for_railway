@@ -28,7 +28,7 @@ app.get('/', (req, res) => {
 
 // Example API route
 app.get('/api/example', (req, res) => {
-  res.json({ message: 'This is a Railway-compatible backend in a single file!' });
+  res.json({ message: 'This is a Railway-compatible backend !' });
 });
 
 // -------------------- SERVER -------------------- //
