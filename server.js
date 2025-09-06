@@ -14,12 +14,10 @@ const PORT = process.env.PORT || 8080;
 const MONGO_URI = 'mongodb+srv://junedahmad9296_db_user:123@cluster0.lugtn6b.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0';
 
 // -------------------- DATABASE -------------------- //
-mongoose.connect(MONGO_URI, {
-  useNewUrlParser: true,
-  useUnifiedTopology: true
-})
-.then(() => console.log('MongoDB connected'))
-.catch(err => console.error('MongoDB connection error:', err));
+mongoose.connect(process.env.MONGO_URI)
+  .then(() => console.log("MongoDB connected"))
+  .catch(err => console.error(err));
+
 
 // -------------------- ROUTES -------------------- //
 app.get('/', (req, res) => {
